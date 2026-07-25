@@ -1,4 +1,4 @@
-# Global-Internet-Adoption-PowerBI-Dashboard-Analyst-Lab-
+# Global-Internet-Adoption-PowerBI-Dashboard-Analyst-Lab
 Interactive Power BI dashboard analyzing global internet adoption trends (2005–2024) using the World Bank World Development Indicators (WDI). The project explores regional disparities, gender-based internet usage, mobile and broadband connectivity, and provides actionable insights to support digital inclusion and data-driven decision-making.
 # Bridging the Digital Divide: A Global Analysis of Internet Adoption Using the World Bank World Development Indicators
 
